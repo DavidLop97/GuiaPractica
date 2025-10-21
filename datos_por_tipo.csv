@@ -1,0 +1,10 @@
+,Monto,Monto,Monto,Proveedores
+,sum,mean,count,nunique
+Tipo_Contratacion,,,,
+Catálogo Electrónico - Compra Directa,34.32,34.32,1,1
+Comunicación Social – Contratación Directa,3300.0,1650.0,2,1
+Contratacion Directa,30237.25,10079.08,3,0
+Licitación De Seguros,80768.13,80768.13,1,1
+Lista Corta,167340.0,83670.0,2,0
+Menor Cuantía,411979.41,137326.47,3,0
+Subasta Inversa Electrónica,294247.33,26749.76,11,1
